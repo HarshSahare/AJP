@@ -1,0 +1,580 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@1&display=swap');
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+body{
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.nav{
+    /* background-color: #fff; */
+    background-color: transparent;
+    color: white;
+    width: 100vw;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    /* justify-content: space-around; */
+    padding: 1rem;
+    z-index: 99999;
+}
+
+.nav > .logo{
+    margin: auto;
+    margin-left: 6rem;
+    display: flex;
+    align-items: center;
+
+}
+
+.nav > .logo > .logo_image{
+    height: 8rem;
+    width: 8rem;
+    position: relative;
+}
+
+.nav > .logo > .logo_image > img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.nav > .logo > .logo_text{
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 1rem;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.nav > .nav-links{
+    margin: auto;
+    display: flex;
+    align-items: center;
+    margin-right: 5rem;
+
+}
+
+.nav > .nav-links > .nav-link{
+    transition: all .3s;
+    color: #dedede;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+.nav > .nav-links > .nav-link .active,.nav > .nav-links > .nav-link:hover{
+    color: white;
+}
+
+
+@keyframes nav-anim {
+    0%{
+        background-color: transparent;
+        color: white;
+    }
+
+    100%{
+        background-color: white;
+        color: black;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+    }
+}
+
+@keyframes nav-anim-rev {
+    100%{
+        background-color: transparent;
+        color: white;
+    }
+
+    0%{
+        background-color: white;
+        color: black;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23);
+    }
+}
+
+@keyframes nav-links-anim {
+    0%{
+        color: #dedede;
+    }
+    100%{
+        color: #363636;
+        
+    }
+}
+
+@keyframes nav-links-anim-rev {
+    100%{
+        color: #dedede;
+    }
+    0%{
+        color: #575757;
+        
+    }
+}
+
+
+
+.homepage{
+    position: relative;
+    background-image: url("img/homepage.jpg");
+    width: 100%;
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+/* .homepage::before{
+    z-index: 1;
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    right: 0px;
+    background-color: rgba(0, 0, 0, .5);
+}
+
+.homepage::after{
+    content: "Anjuman Polytechnic";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 6rem;
+    z-index: 10;
+    font-weight: bolder;
+} */
+
+/* ################################################################################################################################################################### */
+
+
+.about_us{
+    padding-top: 14rem;
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+
+
+.about_us > .row:nth-child(1) > .card{
+    min-height: 20rem;
+    max-width: 20rem;
+    border-radius: 1rem;
+    border: .2rem solid black;
+    background-position: center !important;
+    background-size: 90% 90% !important;
+    transition: all .5s;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+}
+.about_us > .row:nth-child(1) > .card:nth-child(1){
+    margin-left: auto;
+    background: url("img/vision.png");
+    
+
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(2){
+    margin-left: auto;
+    background: url("img/mission.jpg");
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1):hover,
+    .about_us > .row:nth-child(1) > .card:nth-child(2):hover{
+    background-size: 100% 100% !important;
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1):hover::before,.about_us > .row:nth-child(1) > .card:nth-child(2):hover::before{
+    visibility: visible;
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1):hover::after,.about_us > .row:nth-child(1) > .card:nth-child(2):hover::after{
+    visibility: visible;
+    font-size: 4rem;
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1)::before,.about_us > .row:nth-child(1) > .card:nth-child(2)::before{
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    bottom: 0px;
+    right: 0px;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* visibility: hidden; */
+    transition: all .6s;
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1)::after{
+    content: "Vision";
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(2)::after{
+    content: "Mission";
+}
+
+.about_us > .row:nth-child(1) > .card:nth-child(1)::after,.about_us > .row:nth-child(1) > .card:nth-child(2)::after{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 3rem;
+    font-weight: bolder;
+    color: white;
+    /* visibility: hidden; */
+    transition: all .6s;
+
+}
+
+
+/* .about_us > .row:nth-child(1) > .card:nth-child(1)::after{
+    content: "";
+
+} */
+
+
+.about_us > .row:nth-child(1) > .card:nth-child(2){
+    margin-right: auto;
+    margin-left: 10rem;
+}
+
+
+
+.principal_section{
+    background-color: #ebe7e7cc;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    position: relative;
+}
+
+/* .principal_section > .row:nth-child(1){
+    margin-bottom: 2rem;
+} */
+
+.principal_section > .row > .col-md-4 > img{
+    width: 40rem;
+    height: 40rem;
+    object-fit: cover;
+    margin: auto;
+    border-radius: 50%;
+}
+
+.principal_section > .row:nth-child(1) > .col-md-4{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.principal_section > .row:nth-child(1) > .col-md-4 >.principal_desc{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin: auto;
+    margin-top: 2rem;
+    text-align: center;
+    
+    margin-bottom: 2rem;
+}
+
+/* .principal_section > .container{
+    margin: auto;
+    margin-top: 5rem;
+} */
+
+/* .principal_section > .container > div{
+    padding: 2rem;
+    padding-left: 4rem;
+} */
+
+.principal_section > .row > .col-md-8{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.principal_section > .row > .col-md-8 > .principal_desc > .pos > i,.hod_sectiom > div > .hod_desc > .pos > i{
+    color: #cb2d6f;
+    font-weight: 500;
+    font-size: 2rem;
+    text-transform: capitalize;
+    margin-bottom: 1rem;
+    font-family: 'PT Serif Caption', serif;
+
+}
+
+.principal_section > .row > .col-md-8 > .principal_desc > .name,.hod_sectiom > div > .hod_desc > .name{
+    margin-top: 1rem;
+    font-size: 2.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.principal_section > .row > .col-md-8 > .row:nth-child(1){
+    margin-top: -15rem;
+}
+.principal_section > .row > .col-md-8 > .row > .title{
+    font-size: 2.5rem;
+    font-weight: bolder;
+    width: fit-content;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.principal_section > .row > .col-md-8 > .row:nth-child(2) > .title{
+    margin-top: 2rem;
+}
+
+.principal_section > .row > .col-md-8 > .row > .desc{
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    padding-right: 5rem;
+    text-align: justify;
+}
+.principal_section > .row > .col-md-8 > .row > .title::after{
+    content: "";
+    position: absolute;
+    bottom: .2px;
+    height: .2rem;
+    left: 0px;
+    right: 0px;
+    background-color: #cb2d6f;
+}
+
+
+.hod_sectiom{
+    background-color: #ebe7e7cc;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+.hod_sectiom > div >img{
+    margin-left: 2rem;
+    width: 40rem;
+    height: 40rem;
+    border-radius: 50%;
+}
+
+.hod_sectiom > .col-md-8{
+    margin-top: 6rem;
+}
+
+.hod_sectiom > .col-md-8 {
+    text-align: end;
+}
+
+.hod_sectiom > .col-md-8 > .row > p:nth-child(1){
+    margin-top: 2rem;
+}
+.hod_sectiom > .col-md-8 > .row > p {
+    font-size: 1.8rem;
+}
+
+
+/* #################################################################################################################################### */
+
+
+#facilities{
+    min-height: 100vh;
+    min-width: 100vw;
+}
+
+#facilities > .title{
+    padding: 11rem 0px 4rem 4rem;
+    align-items: center;
+    font-size: 5rem;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 11rem;
+}
+
+#facilities > .row > .card_container{
+    width: fit-content;
+    height: fit-content;
+    margin: auto ;
+}
+
+#facilities > .row > .card_container > .card::after{
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgba(0, 0, 0, .6);
+}
+
+#facilities > .row > .card_container > .card::before{
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    z-index: 10;
+    font-size: 5rem;
+    font-weight: 600;
+}
+
+#facilities > .row > .card_container:nth-child(1) > .card::before{
+    content: "Campus";
+}
+
+#facilities > .row > .card_container:nth-child(2) > .card::before{
+    content: "Event";
+}
+
+#facilities > .row > .card_container:nth-child(3) > .card::before{
+    content: "Class";
+}
+
+#facilities > .row > .card_container:nth-child(4) > .card::before{
+    content: "Lab";
+}
+
+#facilities > .row > .card_container:nth-child(5) > .card::before{
+    content: "Library";
+}
+
+#facilities > .row > .card_container:nth-child(6) > .card::before{
+    content: "Seminar";
+}
+
+
+#facilities > .row > .card_container > .card{
+    width: 40rem;
+    cursor: pointer;
+    margin: auto;
+    margin-top: 5rem;
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+#facilities > .row > .card_container > .card:nth-child(4) , #facilities > .row > .card_container > .card:nth-child(5){
+    margin-top: 5rem;
+}
+
+
+#facilities > .row > .card_container > .card > img{
+    height: 24rem;
+    object-fit: cover;
+}
+
+
+.facilities_preview{
+    display: none;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0px;
+    left: 0px;
+    background-color: rgba(0, 0, 0, .6);
+    z-index: 1000000;
+}
+
+.facilities_preview > .box{
+    width: 80vw;
+    margin: auto;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 1rem;
+}
+
+.facilities_preview > .box > .facility_preview_cross_btn{
+    width: 2.5em;
+    margin-left: auto;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.facilities_preview > .box > .carousel{
+    display: none;
+}
+
+.facilities_preview > .box > .carousel > .carousel-inner > .carousel-item  > img{
+    height: 53.5rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* ############################################################################################################################### */
+
+#faculty{
+    padding-top: 10rem;
+}
+
+
+#faculty > .title{
+    font-size: 5rem;
+    font-weight: 700;
+    padding-left: 4rem;
+    text-align: center;
+    padding-top: 4rem;
+}
+
+#faculty > .carousel {
+    width: 50vw;
+    margin-left: auto;
+    margin-top: 4rem;
+    margin-right: auto;
+}
+
+
+
+/* ################################################################################################################################################################### */
+
+.admission_form{
+    padding: 5rem;
+    padding-top: 11rem;
+    padding-bottom: 5rem;
+    min-height: 100vh;
+    background-color: #ebe7e7cc;
+}
+
+.admission_form > .container > .row > .col-md-6 > .title{
+    font-size: xx-large;
+    font-weight: bolder;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.admission_form > .container > .row > .col-md-6 > .mb-3 > label{
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #7a7a7a;
+    font-size: 1.4rem;
+    margin-top: 2rem;
+}
+.admission_form > .container > .row > .col-md-6 > .mb-3 > input , .admission_form > .container > .row > .col-md-6 > .mb-3 > .form-check > label{
+    font-size: 1.4rem;
+}
+
+.college_logo{
+    width: 10rem;
+    height: 10rem;
+    position: relative;
+    margin: auto;
+}
+
+.college_logo > img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}

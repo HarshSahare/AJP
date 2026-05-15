@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+body{
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.about_us{
+    padding: 3rem;
+}
+
+.about_us > .row > .icon:nth-child(1){
+    margin-left: auto;
+}
+
+
+.about_us > .row > .text > .title{
+    font-size: 4rem;
+    font-weight: bolder;
+    position: relative;
+    width: fit-content;
+    margin-bottom: 3rem;
+
+}
+
+.about_us > .row:nth-child(1){
+    margin-bottom: 5rem;
+    
+}
+
+.about_us > .row{
+    /* align-items: center; */
+    padding-left: 5rem;
+}
+
+.about_us > .row > .text , .about_us > .row > .icon{
+    display: flex;
+    position: relative;
+}
+
+.about_us > .row > .icon, .about_us > .row > .icon > img{
+    overflow: hidden;
+}
+
+
+.about_us > .row > .icon {
+    padding: 0px;
+    border: .2rem solid black;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.about_us > .row > .icon > img{
+    object-fit: cover;
+    width: 100%;
+    height: 25rem;
+}
+
+.about_us > .row > .icon::after{
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+
+.about_us > .row > .icon:hover::before{
+    font-size: 3rem;
+    visibility: visible;
+}
+
+.about_us > .row > .icon::before{
+    
+    color: white;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    position: absolute;
+    font-size: 1rem;
+    font-weight: 500;
+    z-index: 10;
+    visibility: hidden;
+    transition: all .5s;
+    
+}
+
+.about_us > .row > .icon:nth-child(1)::before{
+    content: "Vision";
+}
+
+.about_us > .row > .icon:nth-child(2)::before{
+    content: "Mission";
+}
+
+.about_us > .row:nth-child(1) > .icon >img{
+    
+    margin-left: auto;
+}
+
+.about_us > .row > .text{
+    flex-direction: column;
+}
+
+.about_us > .row > .text > .title::after{
+    content: "";
+    position: absolute;
+    bottom: .5px;
+    height: .5rem;
+    left: 0px;
+    right: 0px;
+    background-color: rgb(255, 94, 0);
+    
+}
+
+.about_us > .row > .text > .desc{
+    font-size: 2rem;
+}
